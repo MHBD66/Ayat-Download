@@ -6,11 +6,9 @@ Ayat is a Bangla-speaking AI assistant for your Android phone. You talk to it li
 
 ## Download
 
-**[Download Ayat.apk (latest)](https://github.com/MHBD66/Ayat-Download/releases/latest/download/Ayat.apk)**
+**[Download Ayat.apk (latest)](https://github.com/MHBD66/Ayat-Download/raw/main/Ayat.apk)**
 
-All versions: [Releases](https://github.com/MHBD66/Ayat-Download/releases)
-
-You can check the file with the SHA-256 value written on the release page.
+Size about 64 MB. To check the file, compare its SHA-256 with the value in [Ayat.apk.sha256](Ayat.apk.sha256).
 
 ## What it can do
 
